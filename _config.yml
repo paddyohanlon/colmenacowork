@@ -52,6 +52,8 @@ t:
     logo_alt: "Logo de La Colmena espacio de coworking rural"
     skip_link_anchor_text: "Saltar al contenido principal"
     skip_link_target_anchor_text: "Inicio del contenido principal"
+    map_iframe_title: "Mapa de La Colmena Coworking en Prado del Rey"
+    youtube_play_label: "Reproducir vídeo"
     main_menu_aria_label: "Navigación principal"
     language_switcher_aria_label: "Cambiar idioma"
     main_menu:
@@ -104,6 +106,8 @@ t:
     logo_alt: "La Colmena rural coworking space logo"
     skip_link_anchor_text: "Skip to main content"
     skip_link_target_anchor_text: "Start of main content"
+    map_iframe_title: "Map of La Colmena Coworking in Prado del Rey"
+    youtube_play_label: "Play video"
     main_menu_aria_label: "Main menu"
     language_switcher_aria_label: "Change language"
     main_menu:

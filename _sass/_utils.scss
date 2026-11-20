@@ -50,6 +50,9 @@
   position: absolute;
   margin: 0;
   padding: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
 }
 
 .skip-link {
@@ -79,12 +82,12 @@
 .skip-link.display-at-top-on-focus {
   top: 0;
   left: 0;
-  width: 100%;
 }
 
 .skip-link.display-at-top-on-focus:focus {
   -webkit-clip-path: none;
   clip-path: none;
+  width: 100%;
   z-index: 999;
   height: 80px;
   line-height: 80px;

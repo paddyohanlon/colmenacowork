@@ -29,7 +29,7 @@ Prado del Rey es un pueblo encantador ubicada en el corazón de la Sierra de Cá
 
 El pueblo de Prado del Rey está rodeado de paisaje impresionante y colinas ondulantes, ofreciendo a las empresas y a sus empleados un ambiente tranquilo e inspirador en el que trabajar.
 
-<iframe class="responsive-iframe" width="560" height="315" src="https://www.youtube-nocookie.com/embed/SnVUbRg9Hek" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+{% include youtube-facade.html id="SnVUbRg9Hek" title="Prado del Rey" thumbnail="/assets/images/video-prado-del-rey" %}
 
 ## 2. Proximidad a las principales ciudades
 

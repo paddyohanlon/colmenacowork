@@ -29,7 +29,7 @@ Prado del Rey is a charming town located in the heart of the Sierra de Cadiz in 
 
 The town of Prado del Rey is surrounded by stunning scenery and rolling hills, offering businesses and their employees a tranquil and inspiring environment in which to work.
 
-<iframe class="responsive-iframe" width="560" height="315" src="https://www.youtube-nocookie.com/embed/SnVUbRg9Hek" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+{% include youtube-facade.html id="SnVUbRg9Hek" title="Prado del Rey" thumbnail="/assets/images/video-prado-del-rey" %}
 
 ## 2. Proximity to Major Cities
 
