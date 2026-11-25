@@ -9,7 +9,7 @@ ref: videojuegos
 
 ## Demo del proyecto completo
 
-[Demo videojuego](/videojuegos/paddy). Se necesita teclador. Use las flechas para mover el personaje y colectar objetos.
+[Demo videojuego](/videojuegos/paddy). Se necesita teclado. Use las flechas para mover el personaje y colectar objetos.
 
 ## Clase 1
 

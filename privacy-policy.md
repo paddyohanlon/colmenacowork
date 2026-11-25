@@ -74,9 +74,9 @@ There is no prevision of sending personal information to other countries.
 
 Any person has the right to obtain confirmation about La Colmena Coworking treating their personal information.
 
-Interested people have the right to access their personal data, as well as asking for rectification of inaccurate data or asking for its deletion. People also have the right to request for transfer of the data. In certain circumstances, interested parties will be able to ask for the limitation of the treatment of their data, in which case we will only keep them for the exercise or defense of complaints. In certain circumstances and for reasons related with their specific situation, interested parties will be able to oppose to the treatment of their data. In this case, La Colmena Coworking will stop using the data, except for imperative and legitimate reasons. Users will be able to exercise their rights by addressing the agent responsible for the treatment of data. When sending commercial information, the user will be able to oppose the treatment of their information with that end.
+Interested people have the right to access their personal data, as well as asking for rectification of inaccurate data or asking for its deletion. People also have the right to request for transfer of the data. In certain circumstances, interested parties will be able to ask for the limitation of the treatment of their data, in which case we will only keep them for the exercise or defense of complaints. In certain circumstances and for reasons related with their specific situation, interested parties will be able to oppose the treatment of their data. In this case, La Colmena Coworking will stop using the data, except for imperative and legitimate reasons. Users will be able to exercise their rights by addressing the agent responsible for the treatment of data. When sending commercial information, the user will be able to oppose the treatment of their information with that end.
 
-If the user has granted permission for any specific end, it has the right to retreat the consent at any given moment, without that affecting the legitimacy of the treatment based in the consent prior to its withdrawal. In case that the user feels that his or her data protection rights have been breached, a complaint can be filed at the control authority through the website <www.agpd.es>.
+If the user has granted permission for any specific end, it has the right to withdraw the consent at any given moment, without that affecting the legitimacy of the treatment based in the consent prior to its withdrawal. In case that the user feels that his or her data protection rights have been breached, a complaint can be filed at the control authority through the website <www.agpd.es>.
 
 ### 8: How have we obtained your information?
 
@@ -89,4 +89,4 @@ The categories of data that are treated and stored are:
 - Commercial information.
 - Economic data.
 
-Special categories of personal information are not stored (ethnicity, political opinions, religious or philosophical convictions, union afiliation, genetic data, biometric data that could identify someone in particular, health related information or sexual orientation information).
+Special categories of personal information are not stored (ethnicity, political opinions, religious or philosophical convictions, union affiliation, genetic data, biometric data that could identify someone in particular, health related information or sexual orientation information).

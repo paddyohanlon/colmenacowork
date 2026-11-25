@@ -19,7 +19,7 @@ keywords: tipos de coworking
   />
 </figure>
 
-Desde el auge de los espacios de coworking, cada vez son más las personas que buscan un entorno de trabajo flexible que satisfaga sus necesidades. El lugar de trabajo moderno se encuentra en una época de cambio. El tradicional trabajo de oficina de 9 a 5, con el cubículo en la esquina, ha sido sustituido por acuerdos más flexibles que pueden satisfacer las diversas necesidades de los coworkers.
+Desde el auge de los espacios de coworking, cada vez son más las personas que buscan un entorno de trabajo flexible que satisfaga sus necesidades. El lugar de trabajo moderno se encuentra en una época de cambio. El tradicional trabajo de oficina de 9 a 5, con el cubículo en la esquina, ha sido sustituido por acuerdos más flexibles que pueden satisfacer las diversas necesidades de los trabajadores.
 {: .large }
 
 <!--more-->
@@ -127,4 +127,4 @@ Un coworking para grandes empresas ayuda a
 
 Si estás buscando un lugar de coworking, pero no estás seguro de por dónde empezar o qué tipo de espacio de trabajo se ajustará mejor a lo que estás buscando, esperemos que este artículo ha sido útil.
 
-Y por cierto, si coworking rural te parece interesante, contactanos [La Colmena Coworking Rural]({{ site.url }}).
+Y por cierto, si coworking rural te parece interesante, contáctanos [La Colmena Coworking Rural]({{ site.url }}).

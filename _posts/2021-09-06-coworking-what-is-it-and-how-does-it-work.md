@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Coworking: what is it and how does it work?"
-description: A detailed explication of what a coworking space is, its origins, how it works and why you should consider joining one.
+description: A detailed explanation of what a coworking space is, its origins, how it works and why you should consider joining one.
 image: assets/images/social/coworking-que-es-y-como-funciona.jpg
 lang: en
 ref: coworking-que-es-y-como-funciona
