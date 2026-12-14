@@ -48,7 +48,7 @@ A pesar de estar ubicado en el corazón de la Sierra de Cádiz, Prado del Rey es
 
 ## 3. Coste de vida asequible
 
-El coste de vida en Prado del Rey es significativamente más économico que en muchas otras provincias de España, lo que lo convierte en una ubicación asequible para que las empresas se establezcan y para que los empleados vivan.
+El coste de vida en Prado del Rey es significativamente más económico que en muchas otras provincias de España, lo que lo convierte en una ubicación asequible para que las empresas se establezcan y para que los empleados vivan.
 
 ## 4. Fuertes conexiones de transporte
 
@@ -77,7 +77,7 @@ El centro de retiro de yoga de renombre internacional, Suryalila, está ubicado 
 
 Varios restaurantes locales ofrecen opciones de comida vegana.
 
-Al estar ubicado justo en la frontera de la Sierra de Grazalema, se pueden hacer senderismo en todas direcciones. El pueblo incluso alberga una de las carreras de ultramaratón de montaña más icónicas de Andalucía, [CMSB, Cien Millas Sierras del Banolero](https://www.clubtriton.org/cienmillassb/) si tú o tus empleados quieren emprender un desafío épico.
+Al estar ubicado justo en la frontera de la Sierra de Grazalema, se pueden hacer senderismo en todas direcciones. El pueblo incluso alberga una de las carreras de ultramaratón de montaña más icónicas de Andalucía, [CMSB, Cien Millas Sierras del Bandolero](https://www.clubtriton.org/cienmillassb/) si tú o tus empleados quieren emprender un desafío épico.
 
 ## 7. Espacio de coworking
 
@@ -94,7 +94,7 @@ La Colmena Coworking es un espacio de coworking rural con un ambiente amable, in
 
 ## 8. Escena Emprendedora en Crecimiento
 
-El pueblo es el hogar de una escena emprendedora en crecimiento, con una variedad de nuevas empresas y negocios pequeños, incluyendo un número cada vez mayor de trabajadores de otras paises y cuidades que se han mudado aquí.
+El pueblo es el hogar de una escena emprendedora en crecimiento, con una variedad de nuevas empresas y negocios pequeños, incluyendo un número cada vez mayor de trabajadores de otros países y ciudades que se han mudado aquí.
 
 ## 9. Un Ambiente Acogedor
 

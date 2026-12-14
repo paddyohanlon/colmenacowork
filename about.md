@@ -201,7 +201,7 @@ Cristina poured her heart and soul into designing and decorating the space, hand
 
 Abraham helped with legal and accounting advice.
 
-Rosa helped us assess several potential locations, and her husband Alfonso genorously drew our worker bees.
+Rosa helped us assess several potential locations, and her husband Alfonso generously drew our worker bees.
 
 {% include bees-talking.html lang="en" %}
 

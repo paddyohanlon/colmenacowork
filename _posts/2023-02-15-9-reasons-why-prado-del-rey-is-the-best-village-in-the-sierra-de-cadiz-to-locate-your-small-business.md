@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "9 Reasons Why Prado Del Rey is the Best Village in the Sierra De Cadiz to Locate Your Small Business"
-description: Are you an entrepeneur, remote worker, or freelancer looking for the ideal Spanish village to relocate to? Here are ten reasons to consider Prado del Rey in the Sierra de Cadiz.
+description: Are you an entrepreneur, remote worker, or freelancer looking for the ideal Spanish village to relocate to? Here are ten reasons to consider Prado del Rey in the Sierra de Cadiz.
 image: assets/images/social/prado-del-rey-de-noche.jpg
 lang: en
 ref: prado-para-empresas
@@ -77,7 +77,7 @@ The internationally acclaimed yoga retreat centre, [Suryalila](https://www.surya
 
 Several local restaurants offer vegan-friendly dining options.
 
-Being located right at the border of the Sierra de Grazalema you can hike in all directions. The village even hosts one of the most iconic mountain ultra marathons in Andalusia, [CMSB, Cien Millas Sierras del Banolero](https://www.clubtriton.org/cienmillassb/) if you or your employees feel like undertaking an epic challenge.
+Being located right at the border of the Sierra de Grazalema you can hike in all directions. The village even hosts one of the most iconic mountain ultra marathons in Andalusia, [CMSB, Cien Millas Sierras del Bandolero](https://www.clubtriton.org/cienmillassb/) if you or your employees feel like undertaking an epic challenge.
 
 ## 7. Coworking Space
 

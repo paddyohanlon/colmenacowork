@@ -12,7 +12,7 @@ keywords: mejorar productividad
   <img
     src="/assets/images/mejorar-productividad.jpg"
     srcset="/assets/images/mejorar-productividad@2x.jpg 2x"
-    alt="Mejorar productividad. Una imagen de una oficina con un pared cubierto en papeles de notas en colores distinctas."
+    alt="Mejorar productividad. Una imagen de una oficina con un pared cubierto en papeles de notas en colores distintas."
     height="379"
     width="568"
     loading="lazy"
@@ -121,7 +121,7 @@ Ser un profesional no es una tarea fácil, y requiere algo más que inteligencia
 
 Hay muchas carreras y cursos especializados en [plataformas para estudiar en línea](https://trabajarporelmundo.org/7-plataformas-para-realizar-cursos-online-gratuitos/), que pueden llevar a alguien por el camino de convertirse en un profesional experto en su campo.
 
-Invertir en formación es una apuesta segura para mejorar tu competitividad y la productividad. El desarrollo profesional continuo te mantiene al tanto de las tendencias, lo que puede motivar a la productividad ya conseguir proyectos con nuevas oportunidades de crecimiento.
+Invertir en formación es una apuesta segura para mejorar tu competitividad y la productividad. El desarrollo profesional continuo te mantiene al tanto de las tendencias, lo que puede motivar a la productividad y a conseguir proyectos con nuevas oportunidades de crecimiento.
 
 ## 6. Renta un espacio de trabajo colaborativo diferente
 
