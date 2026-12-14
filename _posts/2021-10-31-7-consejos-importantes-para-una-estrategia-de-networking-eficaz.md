@@ -112,7 +112,7 @@ En conferencias, webinars u otros eventos en los que te reúnas con mucha gente,
 
 Más bien, busca colaborar con los demás en torno a intereses comunes, incluso si esto significa dejar de lado algunas ideas sobre lo que querías obtener del evento. Es muy probable que haya más oportunidades más adelante sobre la base de las discusiones que tengan lugar.
 
-## Conclusion
+## Conclusión
 
 El networking es el proceso de establecer conexiones con personas, organizaciones y recursos para ayudarte a hacer crecer tu negocio o carrera. El trabajo en red tiene muchos beneficios, como el acceso a nueva información, las oportunidades de colaboración, el aumento de la visibilidad en la comunidad, las referencias de otros profesionales que los conocen bien y mucho más.
 
