@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "¿Qué es un freelance? Guía Completa"
-description: La fuerza de trabajo está creciendo con los freelancers y tu puedes sumarte. Aprende qué es un freelance y cómo conseguir trabajo con esta guía.
+description: La fuerza de trabajo está creciendo con los freelancers y tú puedes sumarte. Aprende qué es un freelance y cómo conseguir trabajo con esta guía.
 image: assets/images/social/que-es-un-freelance.jpg
 lang: es
 ref: que-es-un-freelance
@@ -12,7 +12,7 @@ keywords: qué es un freelance
   <img
     src="/assets/images/que-es-un-freelance.jpg"
     srcset="/assets/images/que-es-un-freelance@2x.jpg 2x"
-    alt="Qué es un freelance? Una imagen de un portátil en una mesa de madera situado fuera en un jardín bonito."
+    alt="¿Qué es un freelance? Una imagen de un portátil en una mesa de madera situada fuera en un jardín bonito."
     height="379"
     width="568"
     loading="lazy"
@@ -30,7 +30,7 @@ A continuación, exponemos únicamente nuestra opinión y esto no constituye ase
 
 ## ¿Cómo funciona el trabajo como freelancer?
 
-Un freelancer es un trabajador autónomo que es contratado por empresas u otra persona para realizar una determinada tarea. Los empresarios entran en esta categoría, pero ser freelancer también puede ser periodistas, contables, diseñadores, blogueros, programadores, etc.
+Un freelancer es un trabajador autónomo que es contratado por empresas u otra persona para realizar una determinada tarea. Los empresarios entran en esta categoría, pero los freelancers también pueden ser periodistas, contables, diseñadores, blogueros, programadores, etc.
 
 El término "freelance" se remonta a los años 1700, cuando se utilizó para referirse a mercenario(s) ([free = libre y lance = lanza](https://es.wikipedia.org/wiki/Trabajador_aut%C3%B3nomo)) es decir, caballeros que no servían a ningún señor en específico y cuyos servicios podían ser contratados por cualquiera.
 
@@ -133,7 +133,7 @@ Gracias a cada plataforma, podrás conseguir tus primeros trabajos en tu campo. 
     <img
       src="/assets/images/payoneer-el-mundo-de-freelance.jpg"
       srcset="/assets/images/payoneer-el-mundo-de-freelance@2x.jpg 2x"
-      alt="Una infografía de Payoneer mostrando varios páginas relacionadas con freelancing."
+      alt="Una infografía de Payoneer mostrando varias páginas relacionadas con freelancing."
       height="506"
       width="568"
       loading="lazy"
@@ -150,6 +150,6 @@ Además de todo esto, LinkedIn a partir de este 2021 habilitó las [páginas de 
 
 Los servicios de tu página se mostrarán en los feeds de tu red. También tu perfil será reconocible en la barra de búsqueda de LinkedIn por los miembros que están y no están en tu red, dependiendo de la configuración de visibilidad de tu perfil. Te recomendamos ponerlo público.
 
-## Conclusion
+## Conclusión
 
 Esperamos haber ayudado a aclarar algunos conceptos sobre lo que hacen los autónomos con esta guía. Si has estado encerrado desde casa trabajando desde casa o viajas por el mundo con tu portátil, un coworking rural como [La Colmena]({{ site.url }}) puede mejorar tu proceso de trabajo.

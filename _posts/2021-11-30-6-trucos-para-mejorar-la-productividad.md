@@ -12,7 +12,7 @@ keywords: mejorar productividad
   <img
     src="/assets/images/mejorar-productividad.jpg"
     srcset="/assets/images/mejorar-productividad@2x.jpg 2x"
-    alt="Mejorar productividad. Una imagen de una oficina con un pared cubierto en papeles de notas en colores distintas."
+    alt="Mejorar productividad. Una imagen de una oficina con una pared cubierta en papeles de notas en colores distintos."
     height="379"
     width="568"
     loading="lazy"
@@ -28,7 +28,7 @@ Algunas personas son naturalmente más productivas que otras. Parece que tienen 
 
 El mundo del trabajo puede ser complicado de navegar. Saber cuánto tiempo se invierte en proyectos y tareas para un empleador o cliente significa que éste está obteniendo el valor de su dinero del trabajador, y no sólo perdiendo horas haciendo cosas que no contribuyen a lograr los objetivos de ninguna manera significativa. Si somos profesionales, este conocimiento debería ser algo natural, ya que también afecta a nuestros propios niveles de productividad (y las cifras rara vez mienten).
 
-A nivel de resultados, la productividad en el trabajo podría medirse con alguna de las siguientes dos formas: por la cantidad de trabajo realizado o por la cantidad de valor creada por los artículos que se han producido.
+A nivel de resultados, la productividad en el trabajo podría medirse con alguna de las siguientes dos formas: por la cantidad de trabajo realizado o por la cantidad de valor creado por los artículos que se han producido.
 
 Para los que optan por trabajar de forma más pausada, será conveniente relacionar los resultados obtenidos con el tiempo. Es preferible un buen uso de los esfuerzos que las horas extras y las interminables jornadas de trabajo que sólo generan un estrés adicional.
 

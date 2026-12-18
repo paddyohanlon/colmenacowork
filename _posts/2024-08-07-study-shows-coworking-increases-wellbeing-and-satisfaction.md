@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Study shows coworking increases wellbeing and satisfaction"
-description: A study the from Journal of Small Business and Enterprise Development shows coworking increases wellbeing and satisfaction.
+description: A study from the Journal of Small Business and Enterprise Development shows coworking increases wellbeing and satisfaction.
 image: assets/images/social/cowomen-social.jpg
 lang: en
 ref: coworking-aumenta-el-bienestar-y-la-satisfaccion
@@ -37,7 +37,7 @@ One of the standout findings of the study is the significant improvement in well
 
 A quote from the study reads:
 
-> You can separate the personal life and work-life in a way that I was not doing when I was a working home as a remote freelancer. So, for me, it mentally works like this. I need this physical separation to change my mind and focus more on what I am doing.
+> You can separate the personal life and work-life in a way that I was not doing when I was working from home as a remote freelancer. So, for me, it mentally works like this. I need this physical separation to change my mind and focus more on what I am doing.
 
 ### Community and Networking
 

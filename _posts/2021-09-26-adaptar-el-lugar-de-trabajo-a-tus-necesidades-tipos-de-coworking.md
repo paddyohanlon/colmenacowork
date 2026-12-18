@@ -28,7 +28,7 @@ Atrás quedaron los días en los que había que trabajar desde casa o en una ofi
 
 ## 1. Coworking generalista
 
-Los coworking generalistas también son espacios colaborativos que no están especializados para ninguna industria en particular. Este tipo de coworking está dirigido a toda clase de profesionales y proporciona un entorno cómodo en el que las personas pueden trabajar juntas para ser más productivas.
+Los coworking generalistas también son espacios colaborativos que no están especializados en ninguna industria en particular. Este tipo de coworking está dirigido a toda clase de profesionales y proporciona un entorno cómodo en el que las personas pueden trabajar juntas para ser más productivas.
 
 Con la variedad de coworkers de distintos backgrounds, puedes hacer de tus proyectos algo más rápido y efectivo. Se ubican generalmente en las grandes ciudades de todo el mundo con rangos de precios diversos según el barrio o localidad en la que esté situado este coworking.
 
@@ -91,7 +91,7 @@ Nuestro espacio [La Colmena Cowork]({{ site.url }}) en Cádiz es un coworking ru
 - Tener acceso a todos los servicios que necesite, como Internet de alta velocidad y salas de reuniones
 - Impulsar la creatividad y la productividad con un entorno más tranquilo y natural
 - Trabajar en un entorno remoto pero accesible
-- Aprovechar de gastos más baratos de vivir en un pueblo o ciudad pequeña
+- Aprovechar los gastos más baratos de vivir en un pueblo o ciudad pequeña
 
 ## 6. Coworking de aventura
 
@@ -125,6 +125,6 @@ Un coworking para grandes empresas ayuda a
 
 ## Conclusión
 
-Si estás buscando un lugar de coworking, pero no estás seguro de por dónde empezar o qué tipo de espacio de trabajo se ajustará mejor a lo que estás buscando, esperemos que este artículo ha sido útil.
+Si estás buscando un lugar de coworking, pero no estás seguro de por dónde empezar o qué tipo de espacio de trabajo se ajustará mejor a lo que estás buscando, esperemos que este artículo haya sido útil.
 
 Y por cierto, si coworking rural te parece interesante, contáctanos [La Colmena Coworking Rural]({{ site.url }}).

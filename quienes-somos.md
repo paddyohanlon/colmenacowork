@@ -1,13 +1,13 @@
 ---
 layout: page
 title: Quiénes somos
-description: Leer nuestra historia, quiénes somos, y como fue creado el coworking.
+description: Leer nuestra historia, quiénes somos, y cómo fue creado el coworking.
 image: assets/images/social/default.jpg
 lang: es
 ref: quienes-somos
 ---
 
-La Colmena fue creado por Francesco y Paddy, con el apoyo de familia y amigos.
+La Colmena fue creada por Francesco y Paddy, con el apoyo de familia y amigos.
 
 <div class="bio-grid">
   <figure class="bio-figure">
@@ -59,7 +59,7 @@ Finalmente, encontramos nuestro hogar en Calle Teniente Trujillo 2 Bajo, Prado d
   <img
     src="/assets/images/fran-trabajando-despacho.jpg"
     srcset="/assets/images/fran-trabajando-despacho@2x.jpg 2x"
-    alt="El despacho pequeño después nuestra renovación"
+    alt="El despacho pequeño después de nuestra renovación"
     height="426"
     width="568"
     loading="lazy"
@@ -146,7 +146,7 @@ Mi tío, Martin, voló desde Irlanda para ayudarnos a montar nuestra pequeña co
     width="568"
     loading="lazy"
   />
-  <figcaption>Cocina en construccion</figcaption>
+  <figcaption>Cocina en construcción</figcaption>
 </figure>
 
 El padre de Francesco nos visitó varias veces e hizo una cantidad de trabajo enorme.
@@ -221,7 +221,7 @@ Ha sido un placer colaborar con los dueños del local. Han sido generosos y nos 
 
 ## Una colmena de creación colaborativa
 
-Tanta colaboración en la creación del espacio ha sido un inicio perfecto. Una inyección de energía positiva para crear un espacio dónde deseamos que este lleno de colaboraciones y gente haciendo proyectos diversos. Un lugar dónde sea un placer trabajar.
+Tanta colaboración en la creación del espacio ha sido un inicio perfecto. Una inyección de energía positiva para crear un espacio donde deseamos que esté lleno de colaboraciones y gente haciendo proyectos diversos. Un lugar donde sea un placer trabajar.
 
 Abrimos nuestras puertas en noviembre de 2022.
 

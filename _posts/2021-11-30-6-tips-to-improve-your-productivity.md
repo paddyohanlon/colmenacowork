@@ -30,7 +30,7 @@ The world of work can be complicated to navigate. Being aware of how much time i
 
 Productivity at work could be measured in one of two ways: by the amount of work done or by the amount of value created by the items produced.
 
-It will make sense for those who choose to work in a more relaxed way to relate the results obtained with time model.
+It will make sense for those who choose to work in a more relaxed way to relate the results obtained with a time model.
 
 You may have heard the phrase _“the difference one person makes can be more than their words,”_ and in this case, it's true. Professionalism goes beyond what you do and how well you work: it also means the attitude you have when doing that work.
 

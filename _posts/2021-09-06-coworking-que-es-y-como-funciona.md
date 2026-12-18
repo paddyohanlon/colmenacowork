@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Coworking: Qué es y cómo funciona?"
+title: "Coworking: ¿Qué es y cómo funciona?"
 description: Una explicación detallada de lo que es un espacio de coworking, sus orígenes, cómo funciona y por qué deberías considerar unirte a uno.
 image: assets/images/social/coworking-que-es-y-como-funciona.jpg
 lang: es

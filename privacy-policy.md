@@ -62,25 +62,25 @@ Here we indicate the legal framework for the treatment of your data:
 
 ### 5: Who is the data shared with?
 
-The data will be communicated the following platforms:
+The data will be communicated to the following platforms:
 
 - Google servers: document storage.
  
 ### 6: Transfer of data to other countries
 
-There is no prevision of sending personal information to other countries.
+There is no provision for sending personal information to other countries.
 
 ### 7: What are your rights when you provide us with your information?
 
 Any person has the right to obtain confirmation about La Colmena Coworking treating their personal information.
 
-Interested people have the right to access their personal data, as well as asking for rectification of inaccurate data or asking for its deletion. People also have the right to request for transfer of the data. In certain circumstances, interested parties will be able to ask for the limitation of the treatment of their data, in which case we will only keep them for the exercise or defense of complaints. In certain circumstances and for reasons related with their specific situation, interested parties will be able to oppose the treatment of their data. In this case, La Colmena Coworking will stop using the data, except for imperative and legitimate reasons. Users will be able to exercise their rights by addressing the agent responsible for the treatment of data. When sending commercial information, the user will be able to oppose the treatment of their information with that end.
+Interested people have the right to access their personal data, as well as asking for rectification of inaccurate data or asking for its deletion. People also have the right to request for transfer of the data. In certain circumstances, interested parties will be able to ask for the limitation of the treatment of their data, in which case we will only keep them for the exercise or defense of complaints. In certain circumstances and for reasons related to their specific situation, interested parties will be able to oppose the treatment of their data. In this case, La Colmena Coworking will stop using the data, except for imperative and legitimate reasons. Users will be able to exercise their rights by addressing the agent responsible for the treatment of data. When sending commercial information, the user will be able to oppose the treatment of their information with that end.
 
-If the user has granted permission for any specific end, it has the right to withdraw the consent at any given moment, without that affecting the legitimacy of the treatment based in the consent prior to its withdrawal. In case that the user feels that his or her data protection rights have been breached, a complaint can be filed at the control authority through the website <www.agpd.es>.
+If the user has granted permission for any specific end, it has the right to withdraw the consent at any given moment, without that affecting the legitimacy of the treatment based in the consent prior to its withdrawal. In case that the user feels that his or her data protection rights have been breached, a complaint can be filed at the control authority through the website [www.aepd.es](https://www.aepd.es).
 
 ### 8: How have we obtained your information?
 
-Personal information treated in La Colmena Coworking come from the user, client or potential client.
+Personal information treated in La Colmena Coworking comes from the user, client or potential client.
 
 The categories of data that are treated and stored are:
 

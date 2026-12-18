@@ -50,7 +50,7 @@ A continuación te detallamos algunas publicaciones en medios que hemos encontra
     loading="lazy"
   />
 
-Worklife es el único otro coworking rural (además de [La Colmena](/)) del que tenemos conocimiento en la Sierra de Cádiz. Si conoces otro, [háznoslo saber](/contacto)! Nos encantaría conectar.
+Worklife es el único otro coworking rural (además de [La Colmena](/)) del que tenemos conocimiento en la Sierra de Cádiz. Si conoces otro, ¡[háznoslo saber](/contacto)! Nos encantaría conectar.
 
 ### Centros Guadalinfo Vuela
 

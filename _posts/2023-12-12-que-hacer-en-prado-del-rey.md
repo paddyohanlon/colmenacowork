@@ -16,7 +16,7 @@ ref: cosas-que-hacer
     width="568"
     loading="lazy"
   />
-  <figcaption>Prado del Rey, Sierra de Cadiz / La Colmena Rural Coworking</figcaption>
+  <figcaption>Prado del Rey, Sierra de Cádiz / La Colmena Rural Coworking</figcaption>
 </figure>
 
 Esta publicación comparte nuestros restaurantes favoritos, quesos, panadería, actividades al aire libre, y más. Prado del Rey y la Sierra de Grazalema tienen mucho que ofrecer. Estas recomendaciones son solo una pequeña muestra personal.
@@ -74,8 +74,8 @@ La Pastora, del pueblo de Grazalema, se vende en Tres Hornos.
 
 ## Actividades al Aire Libre y de Aventura
 
-- [Senderismo desde Prado del Rey](https://www.grazalemaconencanto.com/informacion/senderos-en-prado-del-rey) (Me encantan las vistas desde el corto paseo hasta el [Cerro Verdugo](https://www.grazalemaconencanto.com/informacion/sendero/subida-al-cerro-verdugo-516)).
-- [Senderismo desde El Bosque](https://www.grazalemaconencanto.com/informacion/senderos-en-el-bosque) (Caminar a lo largo del río ([rio Majaceite](https://www.grazalemaconencanto.com/informacion/sendero/rio-majaceite-186)) desde El Bosque hasta Benamahoma es imprescindible).
+- [Senderismo desde Prado del Rey](https://es.wikiloc.com/rutas/senderismo/espana/andalucia/prado-del-rey) (Me encantan las vistas desde el corto paseo hasta el [Cerro Verdugo](https://www.grazalemaconencanto.com/informacion/sendero/subida-al-cerro-verdugo-516)).
+- [Senderismo desde El Bosque](https://es.wikiloc.com/rutas/senderismo/espana/andalucia/el-bosque) (Caminar a lo largo del río ([río Majaceite](https://www.grazalemaconencanto.com/informacion/sendero/rio-majaceite-186)) desde El Bosque hasta Benamahoma es imprescindible).
 
 Consulta los recursos de [Grazalema con Encanto para más rutas de senderismo en la Sierra de Grazalema](https://www.grazalemaconencanto.com/informacion/senderos).
 

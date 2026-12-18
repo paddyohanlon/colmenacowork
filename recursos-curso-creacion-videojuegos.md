@@ -120,7 +120,7 @@ public class VasoController : MonoBehaviour
 
 [Video 4](https://youtu.be/tSPLDbCwTf8)
 
-Esta semana vamos a añadir un UI simple, mostrando puntos por cada object que colectamos.
+Esta semana vamos a añadir un UI simple, mostrando puntos por cada objeto que colectamos.
 
 Crear nuevo objeto de juego: UI > Texto - TextMeshPro
 Haz doble clic en el objeto de texto para editar, luego mueve el texto a la parte superior de la pantalla.

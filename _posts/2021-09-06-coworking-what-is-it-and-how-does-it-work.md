@@ -154,7 +154,7 @@ The advantages of coworking are diverse. You can find everyone from freelancers,
 - Increases employee wellbeing and productivity
 - Connection and collaboration with other peers
 - Promoting joint innovation projects
-- Allows to train and/or obtain human talent
+- Allows you to train and/or obtain human talent
 - Generates potential business relationships
 
 ## Conclusion

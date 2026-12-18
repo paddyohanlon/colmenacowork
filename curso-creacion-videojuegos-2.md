@@ -7,7 +7,7 @@ lang: es
 ref: videojuegos-2
 ---
 
-Diciember 2023 y enero 2024
+Diciembre 2023 y enero 2024
 
 ## Clase 1
 
