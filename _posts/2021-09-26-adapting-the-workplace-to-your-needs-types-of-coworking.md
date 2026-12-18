@@ -93,7 +93,7 @@ Our space [La Colmena Cowork]({{ site.url_en }}) in Cadiz is a rural coworking. 
 
 ## 6. Adventure Coworking
 
-This is a more recent type of coworking space where you can enjoy outdoor activities with others while getting. Like an adventure themed “workation” (working vacation or holiday).
+This is a more recent type of coworking space where you can enjoy outdoor activities with others while getting work done. Like an adventure themed “workation” (working vacation or holiday).
 
 If you're someone who values the outdoors, trying new things, and needs a place to focus on work at the same time, then this type of place is for you. You can make new connections and explore places with your coworkers or clients in an adventure coworking.
 

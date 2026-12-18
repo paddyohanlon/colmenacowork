@@ -104,7 +104,7 @@ Colabora con otras personas que estén creando redes en áreas complementarias e
 
 ### 6. Mantén un contacto regular con tu red
 
-La gente está ocupada y no quiere saber de otras personas sólo cuando necesitan algo, así que asegúrate de que tu networking es un proceso continuo y no una simple serie de interacciones puntuales en beneficio personal. Las relaciones tanto personales o profesionales, al igual que las plantas, si no las riegas, se marchitan.
+La gente está ocupada y no quiere saber de otras personas sólo cuando necesitan algo, así que asegúrate de que tu networking es un proceso continuo y no una simple serie de interacciones puntuales en beneficio personal. Las relaciones tanto personales como profesionales, al igual que las plantas, si no las riegas, se marchitan.
 
 ### 7. Establece relaciones sólidas desde el principio
 

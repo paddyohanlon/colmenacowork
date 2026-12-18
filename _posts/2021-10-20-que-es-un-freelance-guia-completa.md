@@ -40,7 +40,7 @@ Si lo que haces es trabajar como freelancer, en algún punto tendrás que crear 
 
 ### Eligiendo un tipo de estructura jurídica/tributaria
 
-Uno de los primeros pasos para convertirse en freelancer es registrarte oficialmente. El tipo de entidad legal que elijas determinará los impuestos, la responsabilidad personal y los requisitos de papeleo. Como trabajador freelance, según donde estás ubicado, debes darte de alta en el organismo correspondiente. Varía según la jurisdicción de cada región y/o país.
+Uno de los primeros pasos para convertirse en freelancer es registrarte oficialmente. El tipo de entidad legal que elijas determinará los impuestos, la responsabilidad personal y los requisitos de papeleo. Como trabajador freelance, según donde estés ubicado, debes darte de alta en el organismo correspondiente. Varía según la jurisdicción de cada región y/o país.
 
 ### Pagando los impuestos correspondientes
 
@@ -68,7 +68,7 @@ Garantiza que tanto tú como el cliente entendáis lo que ocurrirá si surge alg
 
 ## Ventajas y desventajas de ser un trabajador autónomo
 
-Las ventajas de ser un trabajador freelance y desempeñarte en el campo de la economía del conocimiento es que puedes decidir dónde trabajas, cuánto tiempo trabajas y qué haces. Además, los autónomos suelen tener mucho tiempo libre para pasar tiempo con la familia o realmente hacer lo que quieran.
+Las ventajas de ser un trabajador freelance y desempeñarte en el campo de la economía del conocimiento son que puedes decidir dónde trabajas, cuánto tiempo trabajas y qué haces. Además, los autónomos suelen tener mucho tiempo libre para pasar tiempo con la familia o realmente hacer lo que quieran.
 
 Sin embargo, ser freelancer tiene algunas desventajas. No tienes ingresos garantizados, así que si no hay trabajo para ti, no hay nada fijo, lo que puede causar problemas financieros si no se tiene un buen pulso y medición regular de las finanzas personales.
 
@@ -96,7 +96,7 @@ Los autónomos tienen una serie de ventajas que vienen con el territorio. Genera
 
 #### Eres tú contra el mundo y nadie más
 
-Por supuesto, el trabajo autónomo tiene algunos contras. Una de ellas es que no puedes llamar a nadie cuando tienes problemas: estás solo. No hay un departamento al que puedas solicitar ayuda tan fácil. Probablemente tengas que afrontar los gastos legales de todo lo que involucre un hecho de esta naturaleza.
+Por supuesto, el trabajo autónomo tiene algunos contras. Una de ellas es que no puedes llamar a nadie cuando tienes problemas: estás solo. No hay un departamento al que puedas solicitar ayuda tan fácilmente. Probablemente tengas que afrontar los gastos legales de todo lo que involucre un hecho de esta naturaleza.
 
 #### Puede ser un modelo de trabajo solitario
 

@@ -40,7 +40,7 @@ El usuario interesado.
 
 - ASOCIACIÓN LA COLMENA COWORKING
 - G67703728
-- Calle Teniente Trujillo 2 Bajo, Prado del Rey, Cadiz
+- Calle Teniente Trujillo 2 Bajo, Prado del Rey, Cádiz
 - 665897255
 - <info@colmenacowork.es>
 

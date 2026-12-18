@@ -224,7 +224,7 @@ And the owners of the space have been amazing to work with, generous and support
 
 So much collaboration in creating the space was the perfect start. An infusion of positive and creative energy to help make a place that we hope will be filled with collaborations, people doing diverse interesting projects, and that's a pleasure to work from.
 
-We opened our doors November 2022.
+We opened our doors in November 2022.
 
 <figure>
   <img

@@ -12,7 +12,7 @@ keywords: coworking-que-es-y-como-funciona
   <img
     src="/assets/images/coworking-que-es-y-como-funciona.jpg"
     srcset="/assets/images/coworking-que-es-y-como-funciona@2x.jpg 2x"
-    alt="Coworking que es y como funciona. Una imagen de dos personas trabajando en un espacio de coworking"
+    alt="Coworking: ¿qué es y cómo funciona? Una imagen de dos personas trabajando en un espacio de coworking"
     height="379"
     width="568"
     loading="lazy"
@@ -31,13 +31,13 @@ Este nuevo concepto de cotrabajo se ha extendido rápidamente por todo el mundo 
     <img
       src="/assets/images/coworking-google-trends-es.jpg"
       srcset="/assets/images/coworking-google-trends-es@2x.jpg 2x"
-      alt="Gráfico de Google Trends mostrando la aumentación del interés a lo largo del tiempo del término 'coworking'"
+      alt="Gráfico de Google Trends mostrando el aumento del interés a lo largo del tiempo del término 'coworking'"
       height="182"
       width="568"
       loading="lazy"
     />
   </a>
-  <figcaption>Gráfico de <a href="https://trends.google.com/trends/explore?hl=es&q=Coworking&geo=ES&date=all#TIMESERIES">Google Trends</a> mostrando la aumentación del interés a lo largo del tiempo del término 'coworking'</figcaption>
+  <figcaption>Gráfico de <a href="https://trends.google.com/trends/explore?hl=es&q=Coworking&geo=ES&date=all#TIMESERIES">Google Trends</a> mostrando el aumento del interés a lo largo del tiempo del término 'coworking'</figcaption>
 </figure>
 
 ## ¿Qué es un coworking?

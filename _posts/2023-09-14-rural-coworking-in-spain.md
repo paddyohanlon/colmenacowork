@@ -96,9 +96,9 @@ Hopefully, we have the chance to participate in the project. At the very least, 
 
 The European Rural Coworking Project is a project of the [European Coworking Assembly](https://coworkingassembly.eu/).
 
-## First Congress on Remote Work Tourism and Digital Nomads of the province of Cádiz
+## First Congress on Remote Work Tourism and Digital Nomads of the province of Cadiz
 
-The **I Congreso de Turismo de Teletrabajo y Nómadas Digitales de la provincia de Cádiz** (First Congress on Remote Work Tourism and Digital Nomads of the province of Cádiz) took place in November 2022. It was organised by the [AETC](https://aetcadiz.com/), Asociación de Empresas Turísticas de Cádiz (Association of Tourism Businesses of Cadiz).
+The **I Congreso de Turismo de Teletrabajo y Nómadas Digitales de la provincia de Cádiz** (First Congress on Remote Work Tourism and Digital Nomads of the province of Cadiz) took place in November 2022. It was organised by the [AETC](https://aetcadiz.com/), Asociación de Empresas Turísticas de Cádiz (Association of Tourism Businesses of Cadiz).
 
 We were encouraged and pleasantly surprised to see a project focused on remote work and digital nomads, and La Colmena joined the AETC in 2023.
 

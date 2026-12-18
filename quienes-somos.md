@@ -64,7 +64,7 @@ Finalmente, encontramos nuestro hogar en Calle Teniente Trujillo 2 Bajo, Prado d
     width="568"
     loading="lazy"
   />
-  <figcaption>Contentos, trabajando después de nuestra primera renovación. Un propósito pequeño logrado!</figcaption>
+  <figcaption>Contentos, trabajando después de nuestra primera renovación. ¡Un propósito pequeño logrado!</figcaption>
 </figure>
 
 Esperábamos que la obra durase sobre tres meses, pero se extendió a casi nueve.
