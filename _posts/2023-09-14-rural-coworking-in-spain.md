@@ -63,15 +63,15 @@ Their services include free WiFi and remote working and coworking desks in some 
 
 Read [Huelva plans to open 46 Guadalinfo Vuela centres in 2023](https://www.huelvahoy.com/articulo/huelva/antonio-sanz-visita-diputacion-huelva-donde-mantendra-reunion-trabajo-presidente-david-toscano/20230915113219281401.html).
 
-### Social and Digital Innovation Centre of Benarrabá
+### Social and Digital Innovation Centre of Benarraba
 
-Benarrabá, a small village in the Serrania de Ronda, is launching a [Social and Digital Innovation Centre](https://www.benarraba.es/14228/centro-de-innovacion-social-y-digital-de-benarraba).
+Benarraba, a small village in the Serrania de Ronda, is launching a [Social and Digital Innovation Centre](https://www.benarraba.es/14228/centro-de-innovacion-social-y-digital-de-benarraba).
 
 > The space "has an area of around 520 square meters spread over three floors, with Fiber Optic connectivity, Coworking areas, all within a Historic Building and in an unparalleled natural environment. Soon, it will house multiple Innovation Projects at all levels."
 
 We hope to visit the centre soon to learn more about the project.
 
-Benarrabá is also part of the initiative [Vente a Vivir a un Pueblo](https://venteaviviraunpueblo.com/pueblo/benarraba/) (Come Live in a Village).
+Benarraba is also part of the initiative [Vente a Vivir a un Pueblo](https://venteaviviraunpueblo.com/pueblo/benarraba/) (Come Live in a Village).
 
 > "The platform that will help city dwellers decide which village is worth moving to, how, and why. Through video profiles, it answers the major questions someone might have when considering the switch from city to village: Connectivity, transportation, housing, education, healthcare, jobs, assistance, etc., and proves that it's much easier, simpler, and more beneficial than one might imagine.
 

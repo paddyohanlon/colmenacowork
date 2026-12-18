@@ -78,7 +78,7 @@ La creación de redes es el proceso de desarrollar contactos sociales dentro de 
 
 ### 1. Ten un objetivo explícito en mente
 
-Puede resultar una tarea titánica establecer una red de contactos si no tienes definido lo que quieres conseguir haciendo networking. ¿Qué quiere conseguir? Averígualo antes de dar cualquier paso en la construcción de su red. Puedes anotar varios objetivos y clasificarlos en primarios, secundarios y terciarios.
+Puede resultar una tarea titánica establecer una red de contactos si no tienes definido lo que quieres conseguir haciendo networking. ¿Qué quieres conseguir? Averígualo antes de dar cualquier paso en la construcción de tu red. Puedes anotar varios objetivos y clasificarlos en primarios, secundarios y terciarios.
 
 ### 2. Busca también mentores, no solo contactos
 

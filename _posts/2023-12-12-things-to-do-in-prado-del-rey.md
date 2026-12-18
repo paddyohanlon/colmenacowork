@@ -83,7 +83,7 @@ Check out the resources from [Grazalema con Encanto for more hikes in the Sierra
 Some of our other favourite activities are:
 
 - Canyoning in La Garganta Verde
-- Cycling the Vía Verde from Puerto Serrano
+- Cycling the Via Verde from Puerto Serrano
 - Rock climbing in Benaocaz or Grazalema
 
 We can put you in touch with a local guide to organise excursions and permits (when needed).

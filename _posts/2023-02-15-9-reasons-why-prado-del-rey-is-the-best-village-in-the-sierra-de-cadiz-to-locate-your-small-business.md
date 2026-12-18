@@ -33,7 +33,7 @@ The town of Prado del Rey is surrounded by stunning scenery and rolling hills, o
 
 ## 2. Proximity to Major Cities
 
-Despite being located in the heart of the Sierra de Cadiz, Prado del Rey is just a short drive, 1-2 hours, from some of Spain's major cities, such as Malaga, Seville, Jerez and Ronda providing easy access to airports, markets and customers.
+Despite being located in the heart of the Sierra de Cadiz, Prado del Rey is just a short drive, 1-2 hours, from some of Spain's major cities, such as Malaga, Seville, Jerez and Ronda, providing easy access to airports, markets and customers.
 
 <figure>
   <img
